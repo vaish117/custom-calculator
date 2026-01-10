@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width" />
+        <title>test page</title>
+
+    </head>
+    <body>
+        
+        <form onsubmit="validateform()">
+            <p>
+                <label for="name">name*</label>
+                <input type="text" id="name" required />
+               
+            </p>
+            <p>
+                <label for="pass">password*</label>
+                <input type="text" id="pass" required/>
+                
+            </p>
+            <button type="submit">submit</button>
+        </form>
+    </body>
+    <script>
+        function validateform(){
+           let name=document.getElementById("name").value;
+           let pass=document.getElementById("pass").value;
+           if(name==""){
+            alert("name must be filled");
+            return false;
+           }
+           if(pass<6){
+            return false;
+           }
+           return true;
+        }
+    </script>
+</html>
